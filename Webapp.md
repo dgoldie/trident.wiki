@@ -9,6 +9,11 @@ Phoenix app:
 * load into agent/ETS (that way we can dynamically update)
 
 ## Endpoints
-* only need one -- gateway?
+* only need one -- gateway? ... /gateway
+
+## Processing (all done async)
+* if session present, send whole request to Auth
+* else send whole request to Directory.
+
 
 
